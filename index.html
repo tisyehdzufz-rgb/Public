@@ -1,2 +1,74 @@
-# Public
-On
+<!doctype html>  <html lang="bn">  
+<head>  
+<meta charset="utf-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1">  
+<meta name="theme-color" content="#0b0b0d">  
+<title>JISHAN TOURNAMENT</title>  
+<style>  
+:root{--bg:#09090b;--panel:#141418;--red:#ef233c;--muted:#a5a5ad;--line:#2a2a31}  
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,"Noto Sans Bengali",sans-serif;line-height:1.55}  
+header{position:sticky;top:0;background:#09090beF;border-bottom:1px solid var(--line);z-index:5}  
+.wrap{width:min(1100px,92%);margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:15px}  
+.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--red)}nav a{color:#ddd;text-decoration:none;margin-left:17px;font-size:14px}  
+.hero{padding:70px 0 55px;background:radial-gradient(ellipse at 80% 20%,#6e101c66,transparent 48%),linear-gradient(120deg,#111116,#09090b)}  
+.tag{display:inline-block;color:#ff9aa6;border:1px solid #8e2634;border-radius:30px;padding:5px 12px;font-size:12px}  
+h1{font-size:clamp(36px,7vw,68px);line-height:1.03;margin:18px 0}.hero p{color:#c6c6cc;max-width:620px}  
+.btn{display:inline-block;border:0;border-radius:8px;padding:12px 18px;background:var(--red);color:white;text-decoration:none;font-weight:800;cursor:pointer}  
+.btn.secondary{background:#24242b;border:1px solid #393941;margin-left:8px}  
+section{padding:42px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:20px}  
+h2{margin:0;font-size:27px}.muted{color:var(--muted);font-size:14px}  
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px}  
+.card h3{margin:10px 0 5px}.pill{font-size:11px;padding:4px 9px;border-radius:20px;background:#25252c;color:#ffb4bc}.pill.free{background:#153426;color:#8af0b4}  
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.stat{background:#15151a;border:1px solid var(--line);padding:14px;border-radius:12px}.stat b{font-size:23px;display:block;color:#fff}  
+form{display:grid;gap:12px}label{font-size:13px;color:#ddd}input,select{width:100%;padding:12px;border-radius:8px;border:1px solid #393941;background:#0d0d11;color:white;margin-top:5px}  
+.note{border-left:3px solid var(--red);padding:10px 13px;background:#211217;color:#e8cbd0;font-size:13px}  
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:12px}  
+#msg{color:#8af0b4;font-size:14px;min-height:22px}  
+@media(max-width:760px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}nav a{margin-left:8px;font-size:12px}.hero{padding:52px 0 42px}}  
+</style>  
+</head>  
+<body>  
+<header><div class="wrap nav">  
+  <div class="brand">JISHAN <span>TOURNAMENT</span></div>  
+  <nav><a href="#tournaments">টুর্নামেন্ট</a><a href="#rules">নিয়ম</a><a href="#join">যোগ দাও</a></nav>  
+</div></header>  
+<main>  
+<section class="hero"><div class="wrap">  
+  <span class="tag">COMMUNITY ESPORTS • BANGLADESH</span>  
+  <h1>PLAY TOGETHER.<br><span style="color:var(--red)">WIN WITH SKILL.</span></h1>  
+  <p>JISHAN TOURNAMENT-এ স্বাগতম। ফ্রি কমিউনিটি ম্যাচে অংশ নাও, ম্যাচের আপডেট দেখো এবং fair play বজায় রাখো।</p>  
+  <a class="btn" href="#tournaments">ম্যাচ দেখো</a><a class="btn secondary" href="#join">রেজিস্ট্রেশন</a>  
+  <div class="stats"><div class="stat"><b>FREE</b><span class="muted">কমিউনিটি ম্যাচ</span></div><div class="stat"><b>SOLO / DUO / SQUAD</b><span class="muted">ম্যাচ ফরম্যাট</span></div><div class="stat"><b>FAIR PLAY</b><span class="muted">সবার জন্য সমান নিয়ম</span></div></div>  
+</div></section>  
+<section id="tournaments"><div class="wrap">  
+  <div class="section-head"><div><h2>চলমান টুর্নামেন্ট</h2><div class="muted">ডেমো তালিকা — আসল ম্যাচের সময় অ্যাডমিন আপডেট করবেন</div></div></div>  
+  <div class="grid">  
+    <article class="card"><span class="pill free">FREE ENTRY</span><h3>Solo Battle</h3><p class="muted">একজন প্লেয়ার • একক ম্যাচ</p><p>Entry: <b>ফ্রি</b></p><a class="btn" href="#join">যোগ দাও</a></article>  
+    <article class="card"><span class="pill free">FREE ENTRY</span><h3>Duo Challenge</h3><p class="muted">দুইজনের দল • টিমওয়ার্ক</p><p>Entry: <b>ফ্রি</b></p><a class="btn" href="#join">যোগ দাও</a></article>  
+    <article class="card"><span class="pill">PAID EVENTS: NOT OPEN</span><h3>Special Tournament</h3><p class="muted">ভবিষ্যৎ ইভেন্টের তথ্য এখানে প্রকাশ হবে।</p><p>পেমেন্ট/এন্ট্রি এখন চালু নেই।</p><span class="muted">Coming soon</span></article>  
+  </div>  
+</div></section>  
+<section id="rules"><div class="wrap">  
+  <h2>টুর্নামেন্টের নিয়ম</h2><div class="card" style="margin-top:17px">  
+    <ul><li>সঠিক Player Name ও Game UID দাও।</li><li>একজনের হয়ে অন্য কেউ ভুয়া তথ্য দিয়ে রেজিস্ট্রেশন করবে না।</li><li>হ্যাক, চিট বা অসম্মানজনক আচরণ নিষিদ্ধ।</li><li>ম্যাচের সময় ও Room তথ্য আয়োজক আলাদাভাবে জানাবেন।</li></ul>  
+    <div class="note">নিরাপত্তার জন্য এই প্রাথমিক ওয়েবসাইটে কোনো টাকা নেওয়া, পুরস্কারের টাকা জমা, বা পেমেন্ট তথ্য সংগ্রহের ব্যবস্থা নেই। আগে ফ্রি ম্যাচ দিয়ে সাইটটি পরীক্ষা করো।</div>  
+  </div>  
+</div></section>  
+<section id="join"><div class="wrap">  
+  <h2>ফ্রি ম্যাচে রেজিস্ট্রেশন</h2><p class="muted">এটি শুধু ডেমো ফর্ম। তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয় না।</p>  
+  <div class="card" style="max-width:600px">  
+    <form id="joinForm">  
+      <label>প্লেয়ারের নাম<input required maxlength="30" placeholder="তোমার গেম নাম"></label>  
+      <label>Game UID<input required inputmode="numeric" maxlength="20" placeholder="তোমার Game UID"></label>  
+      <label>ম্যাচের ধরন<select><option>Solo</option><option>Duo</option><option>Squad</option></select></label>  
+      <button class="btn" type="submit">ডেমো রেজিস্ট্রেশন</button>  
+      <div id="msg" aria-live="polite"></div>  
+    </form>  
+  </div>  
+</div></section>  
+</main>  
+<footer><div class="wrap">© 2026 JISHAN TOURNAMENT • কমিউনিটি ফ্যান সাইট; Garena বা Free Fire-এর অফিসিয়াল ওয়েবসাইট নয়।</div></footer>  
+<script>  
+document.getElementById('joinForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent='ডেমো সফল! এটি আসল রেজিস্ট্রেশন নয়—তথ্য সংরক্ষণ করা হয়নি।';this.reset();});  
+</script>  
+</body></html>
